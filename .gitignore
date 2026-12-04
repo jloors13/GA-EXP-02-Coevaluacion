@@ -1,0 +1,9 @@
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+build/
+# Los PDF compilados deben incluirse en la entrega.

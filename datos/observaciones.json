@@ -1,0 +1,58 @@
+{
+  "evaluador": "Loor Suarez Jordan Josue",
+  "estado": "Borrador parcial, pendiente de validar con hojas manuscritas",
+  "equipos": [
+    {
+      "equipo": "Sánchez, Loor y Zambrano",
+      "tema": "T7 Computación paralela y análisis de RabbitMQ",
+      "propio_equipo": false,
+      "aclaracion": "El usuario confirmó que el integrante Loor es otra persona.",
+      "observaciones_usuario": [
+        "Demostración de un proyecto con tareas para trabajadores e hilos.",
+        "Todos explicaron su parte; algunas veces leían.",
+        "Casi 58 minutos.",
+        "El docente fijó inicialmente 20 minutos y luego permitió demorar lo necesario.",
+        "No hubo preguntas."
+      ],
+      "niveles_propuestos": [
+        2,
+        3,
+        3,
+        4,
+        3,
+        2
+      ],
+      "nota_propuesta": 7.5
+    },
+    {
+      "equipo": "ACMM",
+      "sistema": "Spotify",
+      "tema": "Cloud Computing; título exacto por confirmar",
+      "observaciones_usuario": [
+        "Hubo demostración.",
+        "Explicaban con claridad; no recuerda errores.",
+        "Todos participaron, algunas veces leían.",
+        "Apunte aproximadamente 20 minutos; los demás como 8 minutos cada uno.",
+        "No hubo preguntas."
+      ],
+      "niveles_conversacion": [
+        3,
+        3,
+        4,
+        4,
+        3,
+        3
+      ],
+      "nota_condicionada": 8.4,
+      "advertencia": "D3=4 sin evidencia suficiente confirmada. Con D3=3 la nota es 8.0. Duración total 44 min estimada, no cronometrada."
+    }
+  ],
+  "pendientes_globales": [
+    "Fecha de sesión",
+    "Horas",
+    "Fotos manuscritas",
+    "Otros equipos",
+    "URL de repositorio público",
+    "Validación propia de evidencias, niveles y retroalimentación"
+  ]
+}
