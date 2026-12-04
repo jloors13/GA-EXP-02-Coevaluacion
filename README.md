@@ -52,3 +52,10 @@ Se generan `informe.pdf` y `caratula_sga.pdf`. El segundo debe conservar una sol
 8. Comprobar que el repositorio es público y accesible sin iniciar sesión. Subir al SGA solamente `caratula_sga.pdf`; el informe completo queda en el repositorio.
 
 La guía establece cierre a las 23:59 del día de la sesión. La fecha de esa sesión todavía no está confirmada en este borrador.
+
+## Actualizacion de datos y plantilla en VS Code
+
+Sesion confirmada: 26 de noviembre de 2026. Equipo propio: LPQZ, tema RMI; excluirlo de la coevaluacion. Abrir GA-EXP-02.code-workspace y compilar con Ctrl+Shift+B. Tambien se incluye compilar.ps1.
+
+La carpeta plantilla/ contiene una version vacia de seis temas, con RMI excluido, para completar personalmente a partir de las hojas manuscritas. Consultar plantilla/README.md para los requisitos y la calculadora de nota. El borrador anterior de la raiz se conserva sin validar ni cambiar sus evaluaciones. La caratula ya tiene la fecha confirmada y URL publica. El cierre indicado para esa sesion fue el 26 de noviembre a las 23:59; esta preparacion no acredita una entrega dentro del plazo.
+
